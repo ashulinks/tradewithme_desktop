@@ -1,0 +1,9 @@
+name = "form-api"
+main = "worker.js"
+compatibility_date = "2024-12-01"
+
+[vars]
+SUPABASE_URL = "https://pcusjczznvphjpbqcqiz.supabase.co"
+
+# secrets (set via CLI)
+# wrangler secret put SUPABASE_SERVICE_ROLE_KEY
